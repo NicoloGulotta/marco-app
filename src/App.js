@@ -34,11 +34,7 @@ function App() {
               <FontAwesomeIcon icon={faFacebookF} className="me-2" /> Facebook
             </Button>
           </Col>
-          <Col xs={12} md={6} lg={4} className="mb-3 text-center">
-            <Button className="btn-danger btn-lg btn-block btn-social btn-social btn-instagram" href="https://www.instagram.com/marco_sw_24/profilecard/?igsh=MWVxa3h6NWF4aHhmcg==">
-              <FontAwesomeIcon icon={faInstagram} className="me-2" /> Instagram personale
-            </Button>
-          </Col>
+
           <Col xs={12} md={6} lg={4} className="mb-3 text-center">
             <Button className="btn-danger btn-lg btn-block btn-social btn-social btn-instagram" href="https://www.instagram.com/mc.calisthenics?igsh=enZhbmN3aTk2dmlj">
               <FontAwesomeIcon icon={faInstagram} className="me-2" /> Instagram
@@ -47,6 +43,11 @@ function App() {
           <Col xs={12} md={6} lg={4} className="mb-3 text-center">
             <Button className="btn-dark btn-lg btn-block btn-social btn-tiktok" href="https://www.tiktok.com/@marcocosentino00?lang=it-IT">
               <FontAwesomeIcon icon={faTiktok} className="me-2" /> TikTok
+            </Button>
+          </Col>
+          <Col xs={12} md={6} lg={4} className="mb-3 text-center">
+            <Button className="btn-danger btn-lg btn-block btn-social btn-social btn-instagram" href="https://www.instagram.com/marco_sw_24/profilecard/?igsh=MWVxa3h6NWF4aHhmcg==">
+              <FontAwesomeIcon icon={faInstagram} className="me-2" /> Instagram personale
             </Button>
           </Col>
           <Col xs={12} md={6} lg={4} className="mb-3 text-center">
