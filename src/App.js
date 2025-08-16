@@ -45,7 +45,7 @@ function App() {
             </Button>
           </Col>
           <Col xs={12} md={6} lg={4} className="mb-3 text-center">
-            <Button className="btn-dark btn-lg btn-block btn-social btn-tiktok" href="">
+            <Button className="btn-dark btn-lg btn-block btn-social btn-tiktok" href="https://www.tiktok.com/@marcocosentino00?lang=it-IT">
               <FontAwesomeIcon icon={faTiktok} className="me-2" /> TikTok
             </Button>
           </Col>
